@@ -358,9 +358,9 @@ function weatherRow(today) {
   const md = (s) => `${+s.slice(5, 7)}/${+s.slice(8, 10)}`;
   const ICON = { "晴れ": "☀️", "くもり": "☁️", "雨": "☔", "雪": "⛄" };
   const title = (x) => x.am ? (x.am === x.pm ? `午前も午後も${x.am}` : `午前${x.am}、午後${x.pm}`) : x.main;
-  const icons = (x) => x.am ? `<i>${ICON[x.am]}<small>午前</small></i><i>${ICON[x.pm]}<small>午後</small></i>` : `<i>${ICON[x.main]}<small>1日</small></i>`;
+  const icons = (x) => x.am ? `<i>${ICON[x.am]}<small>午前</small></i><i>${ICON[x.pm]}<small>午後</small></i>` : x.main ? `<i>${ICON[x.main]}<small>1日</small></i>` : "";
   const temp = (x) => x.hi == null && x.lo == null ? "" : `<span class="tmp">${x.hi != null ? `<span class="hi"><small>最高</small>${x.hi}°</span>` : ""}${x.lo != null ? `<span class="lo"><small>最低</small>${x.lo}°</span>` : ""}</span>`;
-  return `<div class="wx"><span class="wxlabel hand">週末の空</span><div class="wdays">${days.map((x) => `<div class="wd${x.obs ? " past" : ""}"><div class="wtop"><b>${md(x.date)}<small>(${x.dow})</small></b><span class="ic" role="img" aria-label="${esc(title(x))}">${icons(x)}</span>${temp(x)}</div>${x.obs ? "" : x.pops && x.pops.length ? `<div class="pop">降水 ${x.pops.map((p) => `${esc(p.label)} ${p.pop}%`).join("　")}</div>` : ""}</div>`).join("")}</div></div><p class="wxsrc">天気は気象庁の予報(茨城県南部。${esc(w.reportLabel)}発表)。気温の予報は土浦、観測はアメダスつくば${days.some((x) => x.src === "県") ? "、先の日は茨城県全体の週間予報(気温は水戸)" : ""}。</p>`;
+  return `<div class="wx"><span class="wxlabel hand">週末の空</span><div class="wdays">${days.map((x) => `<div class="wd${x.obs ? " past" : ""}"><div class="wtop"><b>${md(x.date)}<small>(${x.dow})</small></b><span class="ic" role="img" aria-label="${esc(title(x))}">${icons(x)}</span>${temp(x)}</div>${x.obs ? "" : x.pops && x.pops.length ? `<div class="pop">降水 ${x.pops.map((p) => `${esc(p.label)} ${p.pop}%`).join("　")}</div>` : ""}</div>`).join("")}</div></div><p class="wxsrc">天気は気象庁の予報(茨城県南部。${esc(w.reportLabel)}発表)。気温は、予報が土浦、過ぎた分がアメダスつくば${days.some((x) => x.src === "県") ? "、先の日は茨城県全体の週間予報(気温は水戸)" : ""}。</p>`;
 }
 
 function liveBox() {

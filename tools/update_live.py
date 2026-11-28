@@ -157,15 +157,17 @@ def weekend_weather(now, prev=None):
             old = prev.get(d.isoformat(), {})
             day.update({k: old[k] for k in ("am", "pm", "main") if k in old})
             ob = observed(d, now)
-            if ob and ("am" in day or "main" in day):
-                day.update(ob, obs=True, src=old.get("src", "南部"))
+            if ob:
+                day.update(ob, obs=True, src="南部")
                 days.append(day)
             continue
+        old = prev.get(d.isoformat(), {}) if d == now.date() else {}
         am = [w for t, w in slots if t.date() == d and 6 <= t.hour < 12 and w in WORSE]
         pm = [w for t, w in slots if t.date() == d and 12 <= t.hour < 18 and w in WORSE]
+        am = max(am, key=WORSE.index) if am else old.get("am")
+        pm = max(pm, key=WORSE.index) if pm else old.get("pm")
         if am and pm:
-            day["am"] = max(am, key=WORSE.index)
-            day["pm"] = max(pm, key=WORSE.index)
+            day["am"], day["pm"] = am, pm
             ts = short["timeSeries"][1]
             area = next(a for a in ts["areas"] if a["area"]["code"] == "080020")
             pops = []
@@ -173,8 +175,11 @@ def weekend_weather(now, prev=None):
                 t = datetime.fromisoformat(t)
                 if t.date() == d and t.hour in POP_LABEL and v != "":
                     pops.append({"label": POP_LABEL[t.hour], "pop": int(v)})
-            day["pops"] = pops
+            have = {x["label"] for x in pops}
+            pops += [x for x in old.get("pops", []) if x["label"] not in have and x["label"] in POP_LABEL.values()]
+            day["pops"] = sorted(pops, key=lambda x: list(POP_LABEL.values()).index(x["label"]))
             day["src"] = "南部"
+            day.update({k: old[k] for k in ("hi", "lo") if k in old})
             day.update(temps.get(d, {}))
         else:
             ts = week["timeSeries"][0]
@@ -191,8 +196,13 @@ def weekend_weather(now, prev=None):
                         day["lo"] = int(wt["tempsMin"][i])
         if d == now.date():  # 今日: 予報に最低気温がないときは、けさの観測で補う
             ob = observed(d, now)
-            if "lo" not in day and "lo" in ob:
-                day["lo"], day["loObs"] = ob["lo"], True
+            for k, f in (("hi", max), ("lo", min)):
+                if k in ob and ("am" in day or "main" in day):
+                    day[k] = f(day.get(k, ob[k]), ob[k])
+        if d == now.date() and "am" not in day and "main" not in day and (pm or old):
+            day.update({k: v for k, v in old.items() if k not in day})
+            if "am" not in day and "main" not in day and pm:  # 午後の分しかないとき
+                day.update(main=pm, pops=[], src="南部")
         if "am" in day or "main" in day:
             days.append(day)
     if not days:
