@@ -5,8 +5,14 @@ window.LIVE = {
   "つくば観光コンベンション協会",
   "筑波観光鉄道(ケーブルカー・ロープウェイ)"
  ],
- "fetched": "2026-11-30",
+ "fetched": "2026-12-01",
  "items": [
+  {
+   "date": "2026-12-01",
+   "title": "【つくばで地産地消！農業体験イベント参加者募集】菊芋収穫体験",
+   "url": "https://www.city.tsukuba.lg.jp/soshikikarasagasu/keizaibunogyoseisakuka/gyomuannai/7/19183.html",
+   "src": "つくば市"
+  },
   {
    "date": "2026-11-29",
    "title": "１１月２９日 １６時現在 筑波山方面駐車場情報・交通情報",
@@ -80,22 +86,10 @@ window.LIVE = {
    "src": "筑波観光鉄道"
   },
   {
-   "date": "2026-11-26",
-   "title": "筑波山紅葉情報",
-   "url": "https://mt-tsukuba.com/%e7%ad%91%e6%b3%a2%e5%b1%b1%e7%b4%85%e8%91%89%e6%83%85%e5%a0%b1/",
-   "src": "筑波観光鉄道"
-  },
-  {
    "date": "2026-11-24",
    "title": "点検に伴うケーブルカー・ロープウェイ運行休止について",
    "url": "https://mt-tsukuba.com/%e7%82%b9%e6%a4%9c%e3%81%ab%e4%bc%b4%e3%81%86%e3%82%b1%e3%83%bc%e3%83%96%e3%83%ab%e3%82%ab%e3%83%bc%e3%83%bb%e3%83%ad%e3%83%bc%e3%83%97%e3%82%a6%e3%82%a7%e3%82%a4%e9%81%8b%e8%a1%8c%e4%bc%91%e6%ad%a2/",
    "src": "筑波観光鉄道"
-  },
-  {
-   "date": "2026-11-13",
-   "title": "【つくばで地産地消！農業体験イベント参加者募集】菊芋収穫体験",
-   "url": "https://www.city.tsukuba.lg.jp/soshikikarasagasu/keizaibunogyoseisakuka/gyomuannai/7/19183.html",
-   "src": "つくば市"
   },
   {
    "date": "2026-11-04",
@@ -139,11 +133,18 @@ window.LIVE = {
    "url": "https://mt-tsukuba.com/%e3%80%90%e3%82%b1%e3%83%bc%e3%83%96%e3%83%ab%e3%82%ab%e3%83%bc%e3%80%91%e3%82%aa%e3%83%bc%e3%82%bf%e3%83%a0%e3%83%8a%e3%82%a4%e3%83%88%e3%83%a9%e3%82%a4%e3%83%89%e3%81%ae%e9%96%8b%e5%82%ac%e3%81%ab/",
    "src": "筑波観光鉄道",
    "eventDate": "2026-10-24"
+  },
+  {
+   "date": "2026-10-23",
+   "title": "【ロープウェイ】スターダストクルージングを開催します",
+   "url": "https://mt-tsukuba.com/%e3%80%90%e3%83%ad%e3%83%bc%e3%83%97%e3%82%a6%e3%82%a7%e3%82%a4%e3%80%91%e3%82%b9%e3%82%bf%e3%83%bc%e3%83%80%e3%82%b9%e3%83%88%e3%82%af%e3%83%ab%e3%83%bc%e3%82%b8%e3%83%b3%e3%82%b0%e3%81%ae%e9%96%8b/",
+   "src": "筑波観光鉄道",
+   "eventDate": "2026-10-24"
   }
  ],
  "weather": {
-  "report": "2026-11-30T11:00",
-  "reportLabel": "11月30日11時",
+  "report": "2026-11-30T17:00",
+  "reportLabel": "11月30日17時",
   "days": [
    {
     "date": "2026-12-05",
