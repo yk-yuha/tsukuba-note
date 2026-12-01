@@ -45,12 +45,12 @@ window.SITE = {
   photos: PHOTOS,
 
   yama: {
-    one: "もみじまつりは10月24日から ・ ケーブルカーは10月24日に運行再開、夜の運行もあり ・ 宮脇駅と筑波山頂駅のあたりの紅葉は、11月22日の時点で見ごろ",
+    one: "12月は点検の運休あり ・ ロープウェイは12月7日〜11日と14日〜18日 ・ ケーブルカーは12月21日〜23日 ・ 今の車両は1月11日まで",
     season: [
-      { text: "筑波観光鉄道の紅葉情報では、11月22日(日)の時点で、宮脇駅と筑波山頂駅のあたりがきれいに紅葉し、見ごろです。新しい発表が出たら書き直します", note: "", link: "https://mt-tsukuba.com/%e7%ad%91%e6%b3%a2%e5%b1%b1%e7%b4%85%e8%91%89%e6%83%85%e5%a0%b1/", linkLabel: "筑波観光鉄道の紅葉情報" },
-      { text: "ケーブルカーは、9月から運行を休んでいましたが、10月24日(土)の始発(9時)から運行を再開しました", note: "筑波観光鉄道の発表", link: "https://mt-tsukuba.com/%e7%ad%91%e6%b3%a2%e5%b1%b1%e3%82%b1%e3%83%bc%e3%83%96%e3%83%ab%e3%82%ab%e3%83%bc-%e9%81%8b%e8%a1%8c%e5%86%8d%e9%96%8b%e3%81%ab%e3%81%a4%e3%81%8d%e3%81%be%e3%81%97%e3%81%a6/", linkLabel: "筑波観光鉄道" },
-      { text: "第22回筑波山もみじまつりは、10月24日(土)〜11月30日(月)。同じ期間、筑波山神社・大御堂・ケーブルカー宮脇駅に「竹あかり」が灯ります(17時〜20時。荒天のときは中止の場合あり)", note: "主催者側の目安では、紅葉の見頃は山頂が10月下旬〜11月上旬、中腹が11月中旬〜下旬、山麓が11月下旬〜12月上旬", link: "https://ttca.jp/autumnmttsukuba/", linkLabel: "観光コンベンション協会" },
-      { text: "ケーブルカーの夜の運行「オータムナイトライド」は、10月24日(土)〜11月29日(日)の土日祝と、11月24日(火)〜27日(金)。17時〜20時、20分おきに走ります。夜の運行の時間は、往復の乗車券だけの販売です", note: "ロープウェイの夜の運行は、10月24日〜2月28日の土日祝、17時〜20時", link: "https://mt-tsukuba.com/%e3%80%90%e3%82%b1%e3%83%bc%e3%83%96%e3%83%ab%e3%82%ab%e3%83%bc%e3%80%91%e3%82%aa%e3%83%bc%e3%82%bf%e3%83%a0%e3%83%8a%e3%82%a4%e3%83%88%e3%83%a9%e3%82%a4%e3%83%89%e3%81%ae%e9%96%8b%e5%82%ac%e3%81%ab/", linkLabel: "筑波観光鉄道" },
+      { text: "ロープウェイは、年次点検のため、12月7日(月)〜11日(金)と14日(月)〜18日(金)は運休です。12日(土)・13日(日)・19日(土)・20日(日)は通常どおり走ります", note: "筑波観光鉄道の発表。つつじヶ丘レストハウスは通常どおり営業", link: "https://mt-tsukuba.com/%e7%82%b9%e6%a4%9c%e3%81%ab%e4%bc%b4%e3%81%86%e3%82%b1%e3%83%bc%e3%83%96%e3%83%ab%e3%82%ab%e3%83%bc%e3%83%bb%e3%83%ad%e3%83%bc%e3%83%97%e3%82%a6%e3%82%a7%e3%82%a4%e9%81%8b%e8%a1%8c%e4%bc%91%e6%ad%a2/", linkLabel: "筑波観光鉄道" },
+      { text: "ケーブルカーは、線路の整備のため、12月21日(月)〜23日(水)は運休です。年が明けて、新しい車両を入れる工事のため、1月12日(火)〜2月19日(金)も運休します", note: "筑波観光鉄道の発表", link: "https://mt-tsukuba.com/%e7%82%b9%e6%a4%9c%e3%81%ab%e4%bc%b4%e3%81%86%e3%82%b1%e3%83%bc%e3%83%96%e3%83%ab%e3%82%ab%e3%83%bc%e3%83%bb%e3%83%ad%e3%83%bc%e3%83%97%e3%82%a6%e3%82%a7%e3%82%a4%e9%81%8b%e8%a1%8c%e4%bc%91%e6%ad%a2/", linkLabel: "筑波観光鉄道" },
+      { text: "今のケーブルカー(5代目)が走るのは、1月11日(月・祝)までです。それまで、歴代の車両のカードや、記念のサブレの販売などがあります", note: "サブレは数量限定。筑波観光鉄道の発表", link: "https://mt-tsukuba.com/5%e4%bb%a3%e7%9b%ae%e7%ad%91%e6%b3%a2%e5%b1%b1%e3%82%b1%e3%83%bc%e3%83%96%e3%83%ab%e3%82%ab%e3%83%bc-%e3%83%a9%e3%82%b9%e3%83%88%e3%83%a9%e3%83%b3%e3%82%ad%e3%83%a3%e3%83%b3%e3%83%9a%e3%83%bc%e3%83%b3/", linkLabel: "筑波観光鉄道" },
+      { text: "ロープウェイの夜の運行は、2月28日までの土日祝、17時〜20時です", note: "荒天などで変わることがあります", link: "https://mt-tsukuba.com/%e3%80%90%e3%82%b1%e3%83%bc%e3%83%96%e3%83%ab%e3%82%ab%e3%83%bc%e3%80%91%e3%82%aa%e3%83%bc%e3%82%bf%e3%83%a0%e3%83%8a%e3%82%a4%e3%83%88%e3%83%a9%e3%82%a4%e3%83%89%e3%81%ae%e9%96%8b%e5%82%ac%e3%81%ab/", linkLabel: "筑波観光鉄道" },
     ],
   },
 
@@ -65,20 +65,12 @@ window.SITE = {
   ],
 
   odekake: [
-    { end: "2026-11-22", when: "11月22日(日)", title: "第46回つくばマラソン", place: "つくば市役所(研究学園駅から徒歩7分)", note: "市内で交通規制あり", link: "https://www.tsukuba-marathon.com/", linkLabel: "大会公式" },
-    { end: "2026-11-19", when: "11月19日(木)", title: "アンサンブル・アジュール 18th Concert", place: "つくばカピオ ホール", note: "無料", link: "https://www.tcf.or.jp/exhibition/", linkLabel: "つくばカピオのイベント案内" },
-    { end: "2026-11-28", when: "11月28日(土)", title: "つくば科学フェスティバル2026", place: "つくばカピオ アリーナ", note: "無料", link: "https://www.tcf.or.jp/exhibition/", linkLabel: "つくばカピオのイベント案内" },
-    { end: "2026-11-30", when: "10月24日(土)〜11月30日(月)", title: "筑波山もみじまつり・竹あかり", place: "筑波山(筑波山神社のあたりなど)", note: "竹あかりは17時〜20時", link: "https://ttca.jp/autumnmttsukuba/", linkLabel: "観光コンベンション協会" },
     { end: "2026-12-05", when: "12月5日(土)", title: "ライブジャムアロハつくば", place: "ノバホール 小ホール", note: "無料", link: "https://www.tcf.or.jp/exhibition/", linkLabel: "ノバホールのイベント案内" },
     { end: "2026-12-06", when: "12月5日(土)・6日(日)", title: "ワクドキ安全・安心フェスタ 2026", place: "つくばカピオ アリーナ・ホール", note: "無料", link: "https://www.tcf.or.jp/exhibition/", linkLabel: "つくばカピオのイベント案内" },
-    { end: "2026-10-25", when: "10月25日(日)", title: "トナリエハロウィン2026", place: "トナリエつくばスクエア(つくば駅前)", note: "", link: "https://tonarie-tsukuba.jp/event/", linkLabel: "施設のイベント案内" },
-    { end: "2026-10-29", when: "10月29日(木)", title: "わくわく♪ファミリーコンサート 〜親子で楽しむ金管演奏〜", place: "つくばカピオ アリーナ", note: "無料(要問合せ)", link: "https://www.tcf.or.jp/exhibition/", linkLabel: "つくばカピオのイベント案内" },
-    { end: "2026-11-03", when: "11月3日(火・祝)", title: "筑波実験植物園が、だれでも無料の日", place: "筑波実験植物園(つくば植物園)", note: "文化の日は入園無料", link: "https://tbg.kahaku.go.jp/riyou/nyuen.html", linkLabel: "植物園の公式ページ" },
-    { end: "2026-11-08", when: "11月7日(土)・8日(日)", title: "つくば市民文化祭", place: "つくばカピオ アリーナ・ホール", note: "無料", link: "https://www.tcf.or.jp/exhibition/", linkLabel: "つくばカピオのイベント案内" },
-    { end: "2026-11-15", when: "11月14日(土)・15日(日)", title: "つくば市民文化祭「第48回ノバホール音楽会」", place: "ノバホール", note: "無料", link: "https://www.tcf.or.jp/exhibition/", linkLabel: "ノバホールのイベント案内" },
-    { end: "2026-11-28", when: "11月28日(土)", title: "JAXA 筑波宇宙センターの特別公開", place: "JAXA 筑波宇宙センター", note: "", link: "https://visit-tsukuba.jaxa.jp/", linkLabel: "JAXAの公式サイト" },
+    { end: "2026-12-10", when: "12月10日(木)", title: "♪つくばライアーの響き♪ クリスマス☆コンサート 2026♪", place: "つくばカピオ ホール", note: "無料(要予約)。小学生以上", link: "https://www.tcf.or.jp/exhibition/", linkLabel: "つくばカピオのイベント案内" },
     { end: "2026-12-12", when: "12月12日(土)", title: "ガマムジカ・アンサンブル 冬の演奏会", place: "ノバホール 小ホール", note: "無料", link: "https://www.tcf.or.jp/exhibition/", linkLabel: "ノバホールのイベント案内" },
     { end: "2026-12-13", when: "12月13日(日)", title: "筑波大学吹奏楽団 第96回定期演奏会", place: "ノバホール", note: "無料", link: "https://www.tcf.or.jp/exhibition/", linkLabel: "ノバホールのイベント案内" },
+    { end: "2026-12-20", when: "12月20日(日)", title: "みんなの楽しいコンサート", place: "ノバホール 小ホール", note: "無料", link: "https://www.tcf.or.jp/exhibition/", linkLabel: "ノバホールのイベント案内" },
   ],
 
   readers: [
