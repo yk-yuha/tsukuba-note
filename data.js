@@ -50,6 +50,7 @@ window.SITE = {
       { text: "ロープウェイは、年次点検のため、12月7日(月)〜11日(金)と14日(月)〜18日(金)は運休です。12日(土)・13日(日)・19日(土)・20日(日)は通常どおり走ります", note: "筑波観光鉄道の発表。つつじヶ丘レストハウスは通常どおり営業", link: "https://mt-tsukuba.com/%e7%82%b9%e6%a4%9c%e3%81%ab%e4%bc%b4%e3%81%86%e3%82%b1%e3%83%bc%e3%83%96%e3%83%ab%e3%82%ab%e3%83%bc%e3%83%bb%e3%83%ad%e3%83%bc%e3%83%97%e3%82%a6%e3%82%a7%e3%82%a4%e9%81%8b%e8%a1%8c%e4%bc%91%e6%ad%a2/", linkLabel: "筑波観光鉄道" },
       { text: "ケーブルカーは、線路の整備のため、12月21日(月)〜23日(水)は運休です。年が明けて、新しい車両を入れる工事のため、1月12日(火)〜2月19日(金)も運休します", note: "筑波観光鉄道の発表", link: "https://mt-tsukuba.com/%e7%82%b9%e6%a4%9c%e3%81%ab%e4%bc%b4%e3%81%86%e3%82%b1%e3%83%bc%e3%83%96%e3%83%ab%e3%82%ab%e3%83%bc%e3%83%bb%e3%83%ad%e3%83%bc%e3%83%97%e3%82%a6%e3%82%a7%e3%82%a4%e9%81%8b%e8%a1%8c%e4%bc%91%e6%ad%a2/", linkLabel: "筑波観光鉄道" },
       { text: "今のケーブルカー(5代目)が走るのは、1月11日(月・祝)までです。それまで、歴代の車両のカードや、記念のサブレの販売などがあります", note: "サブレは数量限定。筑波観光鉄道の発表", link: "https://mt-tsukuba.com/5%e4%bb%a3%e7%9b%ae%e7%ad%91%e6%b3%a2%e5%b1%b1%e3%82%b1%e3%83%bc%e3%83%96%e3%83%ab%e3%82%ab%e3%83%bc-%e3%83%a9%e3%82%b9%e3%83%88%e3%83%a9%e3%83%b3%e3%82%ad%e3%83%a3%e3%83%b3%e3%83%9a%e3%83%bc%e3%83%b3/", linkLabel: "筑波観光鉄道" },
+      { text: "宮脇駅・筑波山頂駅・コマ展望台で、スマホのデジタルスタンプラリーの第2弾をやっています。1月11日(月・祝)まで", note: "歴代のケーブルカーなどのデザイン。筑波観光鉄道の発表", link: "https://mt-tsukuba.com/%e3%82%b1%e3%83%bc%e3%83%96%e3%83%ab%e3%82%ab%e3%83%bc%e3%83%87%e3%82%b8%e3%82%bf%e3%83%ab%e3%82%b9%e3%82%bf%e3%83%b3%e3%83%97%e3%83%a9%e3%83%aa%e3%83%bc-%e7%ac%ac2%e5%bc%be%e3%81%8c%e3%82%b9%e3%82%bf/", linkLabel: "筑波観光鉄道" },
       { text: "ロープウェイの夜の運行は、2月28日までの土日祝、17時〜20時です", note: "荒天などで変わることがあります", link: "https://mt-tsukuba.com/%e3%80%90%e3%82%b1%e3%83%bc%e3%83%96%e3%83%ab%e3%82%ab%e3%83%bc%e3%80%91%e3%82%aa%e3%83%bc%e3%82%bf%e3%83%a0%e3%83%8a%e3%82%a4%e3%83%88%e3%83%a9%e3%82%a4%e3%83%89%e3%81%ae%e9%96%8b%e5%82%ac%e3%81%ab/", linkLabel: "筑波観光鉄道" },
     ],
   },
@@ -70,6 +71,7 @@ window.SITE = {
     { end: "2026-12-10", when: "12月10日(木)", title: "♪つくばライアーの響き♪ クリスマス☆コンサート 2026♪", place: "つくばカピオ ホール", note: "無料(要予約)。小学生以上", link: "https://www.tcf.or.jp/exhibition/", linkLabel: "つくばカピオのイベント案内" },
     { end: "2026-12-12", when: "12月12日(土)", title: "ガマムジカ・アンサンブル 冬の演奏会", place: "ノバホール 小ホール", note: "無料", link: "https://www.tcf.or.jp/exhibition/", linkLabel: "ノバホールのイベント案内" },
     { end: "2026-12-13", when: "12月13日(日)", title: "筑波大学吹奏楽団 第96回定期演奏会", place: "ノバホール", note: "無料", link: "https://www.tcf.or.jp/exhibition/", linkLabel: "ノバホールのイベント案内" },
+    { end: "2026-12-18", when: "1月16日(土)・申し込みは12月18日(金)まで", title: "菊芋の収穫体験", place: "採るだけファーム(北中島)", note: "市内に住む人・働く人が対象。10組30人程度、多いときは抽選。大人1,500円、小・中学生1,000円、未就学児は無料", link: "https://www.city.tsukuba.lg.jp/soshikikarasagasu/keizaibunogyoseisakuka/gyomuannai/7/19183.html", linkLabel: "つくば市の案内" },
     { end: "2026-12-20", when: "12月20日(日)", title: "みんなの楽しいコンサート", place: "ノバホール 小ホール", note: "無料", link: "https://www.tcf.or.jp/exhibition/", linkLabel: "ノバホールのイベント案内" },
   ],
 
