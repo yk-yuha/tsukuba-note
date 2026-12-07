@@ -5,7 +5,7 @@ window.LIVE = {
   "つくば観光コンベンション協会",
   "筑波観光鉄道(ケーブルカー・ロープウェイ)"
  ],
- "fetched": "2026-12-07",
+ "fetched": "2026-12-08",
  "items": [
   {
    "date": "2026-12-05",
@@ -116,12 +116,6 @@ window.LIVE = {
    "src": "筑波観光鉄道"
   },
   {
-   "date": "2026-10-29",
-   "title": "【令和8年12月5日（土曜日）～7日（月曜日）】並木交流センター臨時休館のお知らせ",
-   "url": "https://www.city.tsukuba.lg.jp/soshikikarasagasu/shimimbuchiikisiennka/gyomuannai/kyukan/29850.html",
-   "src": "つくば市"
-  },
-  {
    "date": "2026-10-27",
    "title": "【2026年10月24日(土)～】台湾フェアを開催します",
    "url": "https://mt-tsukuba.com/%e5%8f%b0%e6%b9%be%e3%83%95%e3%82%a7%e3%82%a22026%e9%96%8b%e5%82%ac/",
@@ -142,8 +136,8 @@ window.LIVE = {
   }
  ],
  "weather": {
-  "report": "2026-12-07T11:00",
-  "reportLabel": "12月7日11時",
+  "report": "2026-12-07T17:00",
+  "reportLabel": "12月7日17時",
   "days": [
    {
     "date": "2026-12-12",
