@@ -136,8 +136,8 @@ window.LIVE = {
   }
  ],
  "weather": {
-  "report": "2026-12-07T17:00",
-  "reportLabel": "12月7日17時",
+  "report": "2026-12-08T11:00",
+  "reportLabel": "12月8日11時",
   "days": [
    {
     "date": "2026-12-12",
@@ -146,7 +146,7 @@ window.LIVE = {
     "pops": [
      {
       "label": "1日",
-      "pop": 40
+      "pop": 30
      }
     ],
     "src": "県",
