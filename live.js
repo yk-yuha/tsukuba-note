@@ -75,8 +75,8 @@ window.LIVE = {
   }
  ],
  "weather": {
-  "report": "2026-12-15T17:00",
-  "reportLabel": "12月15日17時",
+  "report": "2026-12-16T11:00",
+  "reportLabel": "12月16日11時",
   "days": [
    {
     "date": "2026-12-19",
@@ -89,7 +89,7 @@ window.LIVE = {
      }
     ],
     "src": "県",
-    "hi": 11,
+    "hi": 12,
     "lo": 4
    },
    {
@@ -103,8 +103,8 @@ window.LIVE = {
      }
     ],
     "src": "県",
-    "hi": 8,
-    "lo": 3
+    "hi": 7,
+    "lo": 2
    }
   ]
  }
