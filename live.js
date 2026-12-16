@@ -75,8 +75,8 @@ window.LIVE = {
   }
  ],
  "weather": {
-  "report": "2026-12-16T11:00",
-  "reportLabel": "12月16日11時",
+  "report": "2026-12-16T17:00",
+  "reportLabel": "12月16日17時",
   "days": [
    {
     "date": "2026-12-19",
