@@ -112,8 +112,8 @@ window.LIVE = {
   }
  ],
  "weather": {
-  "report": "2027-01-01T11:00",
-  "reportLabel": "1月1日11時",
+  "report": "2027-01-01T17:00",
+  "reportLabel": "1月1日17時",
   "days": [
    {
     "date": "2027-01-02",
@@ -135,8 +135,8 @@ window.LIVE = {
      }
     ],
     "src": "南部",
-    "lo": -1,
-    "hi": 9
+    "lo": -2,
+    "hi": 10
    },
    {
     "date": "2027-01-03",
